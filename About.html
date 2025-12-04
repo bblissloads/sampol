@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/x-icon" href="img/iconic.ico">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me | kcesplago</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <style>
+    body { margin:0; font-family:'Montserrat',sans-serif; background:#F5F0E6; color:#3E3A36; }
+    header { background:#D6CFC7; padding:20px 40px; display:flex; justify-content:space-between; align-items:center; box-shadow:0 2px 4px rgba(0,0,0,0.1);}
+    header h1 { font-family:'Playfair Display', serif; font-size:28px; color:#4B4237; }
+    nav a { text-decoration:none; color:#3E3A36; margin-left:20px; font-weight:600; transition:color 0.3s;}
+    nav a:hover { color:#6B5B4C; }
+
+    main { padding:60px 40px; display:flex; justify-content:center; min-height:80vh; }
+    .about-container { max-width:900px; background:#EDE6DA; padding:30px; border-radius:12px; box-shadow:0 4px 10px rgba(0,0,0,0.05);}
+    h2 { font-family:'Playfair Display', serif; font-size:26px; margin-bottom:20px; color:#4B4237;}
+    h3 { margin-top:20px; margin-bottom:10px; color:#4B4237;}
+    p { margin-bottom:15px; line-height:1.6; }
+    ul { margin-left:20px; }
+
+   
+    .intro { display:flex; flex-wrap:wrap; align-items:center; margin-bottom:30px; }
+    .intro-text { flex:1; min-width:350px; margin-right:20px; }
+    .intro img { width: 350px; border-radius:12px; object-fit:cover; margin-top:10px; }
+
+    
+    .favorites { margin-top:30px; }
+    .favorite-item { display:flex; align-items:center; margin-bottom:15px; }
+    .favorite-item img { width:60px; height:60px; object-fit:cover; border-radius:8px; margin-right:15px; }
+
+    .btn { display:inline-block; padding:10px 20px; background:#A8937D; color:white; border-radius:8px; text-decoration:none; margin-top:15px; transition:background 0.3s; }
+    .btn:hover { background:#8C735B; }
+
+    footer { text-align:center; padding:20px; background:#D6CFC7; color:#3E3A36;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>kcesplago</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Me</a>
+      <a href="behind.html">Behind the Scenes</a>
+      <a href="inspirations.html">Inspirations</a>
+      <a href="favorites.html">Favorites Wall</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="about-container">
+      <h2>About Me</h2>
+
+      <div class="intro">
+        <div class="intro-text">
+          <p>Hello! I’m Kim Cyrus Esplago, 19 years old. I live in Calauan, Laguna, known for the "sweetest pineapple." Currently, I'm studying at San Pablo Colleges under the College of Computer Studies.</p>
+        </div>
+        <img src="img/hakot.png" alt="Kim Esplago">
+      </div>
+
+      <h3>Fun Facts About Me</h3>
+      <ul>
+        <li>I enjoy challenging myself, like “how fast can I fold this?”</li>
+        <li>I like to mix random foods together and taste-test them.</li>
+        <li>I collect quotes that inspire me to stay positive.</li>
+        <li>I make playlists for every mood or activity.</li>
+        <li>Books, movies, and music are my constant companions.</li>
+      </ul>
+
+      <h3>Favorites & Personal Info</h3>
+      <div class="favorites">
+        <div class="favorite-item">
+          <img src="img/Black.png" alt="Favorite Color">
+          <span>Favorite Color: Black</span>
+        </div>
+        <div class="favorite-item">
+          <img src="img/gyoza.jpg" alt="Favorite Food">
+          <span>Favorite Food: Gyoza</span>
+        </div>
+        <div class="favorite-item">
+          <img src="img/gg.jpg" alt="Passion">
+          <span>Passion: Gaming</span>
+        </div>
+        <div class="favorite-item">
+          <img src="img/masters.png" alt="Dream">
+          <span>Dream: Professional e-Sports Athlete</span>
+        </div>
+        <div class="favorite-item">
+          <img src="img/person.jpg" alt="Personality">
+          <span>Personality: Approachable, friendly, and short-tempered</span>
+        </div>
+      </div>
+
+      <a class="btn" href="behind.html">See Behind the Scenes</a>
+    </div>
+  </main>
+
+  <footer>&copy; 2025 kcesplago | All Rights Reserved</footer>
+</body>
+</html>
